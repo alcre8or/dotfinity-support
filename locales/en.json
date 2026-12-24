@@ -1,0 +1,32 @@
+{
+  "language": "Language",
+  "nav": "Navigation",
+  "support": "Support",
+  "privacy": "Privacy Policy",
+  "heading": "How can we help?",
+  "intro": "Find answers about playing Dotfinity or get in touch by email.",
+  "faq": "Frequently asked questions",
+  "questions": [
+    ["How do I solve a puzzle?", "Drag from a dot to its match, moving up, down, left or right. Connect every pair and fill every cell without crossing paths. If you see numbers, match the numbers. Any solution that follows these rules counts."],
+    ["How do I fix a line or get a hint?", "Retrace a line to shorten it, or tap either dot to erase the line. Hint connects one pair and may cut a line in its way. Tap Undo to reverse the last move."],
+    ["Can I change the grid size or zoom in?", "Tap the grid size at the top left to choose a suggested size or set your own. Spread two fingers to zoom in. Drag from an empty cell or use two fingers to move the grid. Tap Fit to see the whole puzzle."],
+    ["Where is my progress saved?", "Dotfinity works offline and saves your latest puzzle for each grid size on this device. A new puzzle replaces the current one at that size. If saving fails, check your device’s free space. Deleting the app removes local saves. There’s no Dotfinity account or cloud sync to restore them from."],
+    ["Can I play a solved puzzle again?", "Tap the photo icon, open a puzzle in the gallery and tap Replay. Tap Return to go back to your original puzzle. Your saved solution stays in the gallery."],
+    ["How do I delete saved solutions?", "In the gallery, tap Select, choose puzzles and tap Delete. To clear the gallery, go to Settings → Clear gallery. Keep favorites is on by default. Turn it off to include favorites. Deletions are permanent. Your current puzzles and settings stay intact."]
+  ],
+  "contact": "Still need help?",
+  "report": "To report a problem, include your device model, OS version and what happened. Leave out sensitive information and hide personal details in any screenshots.",
+  "updated": "Last updated",
+  "summary": "Dotfinity is an offline puzzle game for iPhone and iPad. The app does not collect or transmit personal data during play.",
+  "sections": [
+    ["Playing the game", "You don’t need an account or an internet connection. The app has no ads, analytics or tracking tools. It does not sell personal data or share gameplay data with third parties."],
+    ["Data on your device", "Dotfinity stores your settings, progress by grid size, replays, solved paths, completion dates and favorites on your device so you can resume puzzles and revisit solutions. Dotfinity has no server copy or cross-device sync. Your device’s backup settings may apply."],
+    ["Keeping and deleting game data", "Progress for a grid size is replaced when you start a new puzzle at that size. Saved solutions do not expire. Delete individual solutions in the gallery or use Settings → Clear gallery. Turn off Keep favorites to delete all solutions. Deleting the app removes its local data. You manage any device backups separately."],
+    ["Email support", "If you email the developer, your email address, message and any attachments are used to answer your request and investigate the issue. Gmail processes the email. You can play without contacting support. Please avoid sending sensitive information."],
+    ["Visiting this website", "These support and privacy pages are hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security. This site adds no analytics or advertising trackers."],
+    ["Questions and requests", "Email the Dotfinity developer at the address below with any questions about this policy. You can ask to access, correct or delete your support emails, or withdraw consent to further use. Changes to this policy will be posted here with a new date."]
+  ],
+  "retention": "The developer keeps this information only as long as needed to answer your question, investigate related issues and follow up. It is deleted without delay once it is no longer needed, unless the law requires it to be kept.",
+  "github": "GitHub Pages and visitor data",
+  "google": "Google Privacy Policy"
+}

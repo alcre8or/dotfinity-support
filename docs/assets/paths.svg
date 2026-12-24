@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 300" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" x="0" y="10" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="2.6" fill="#a7bcfa" opacity=".31"/>
+    </pattern>
+    <radialGradient id="veil"><stop offset=".58" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="fade"><ellipse cx="240" cy="150" rx="248" ry="172" fill="url(#veil)"/></mask>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <g id="node">
+      <circle r="16" fill="currentColor" fill-opacity=".12"/>
+      <circle r="12.5" fill="currentColor"/>
+      <circle cx="-3.5" cy="-4.5" r="3.3" fill="white" opacity=".62"/>
+    </g>
+    <g id="lines" stroke-width="10" stroke-linecap="round">
+      <g color="#58ebd4">
+        <path stroke="currentColor" d="M60 150H80Q100 150 100 130V90Q100 70 120 70H200Q220 70 220 90V110"/>
+        <use xlink:href="#node" x="60" y="150"/><use xlink:href="#node" x="220" y="110"/>
+      </g>
+      <g color="#b39bff">
+        <path stroke="currentColor" d="M140 110V130Q140 150 160 150H240Q260 150 260 130V50Q260 30 280 30H320Q340 30 340 50V70"/>
+        <use xlink:href="#node" x="140" y="110"/><use xlink:href="#node" x="340" y="70"/>
+      </g>
+      <g color="#ff8ca4">
+        <path stroke="currentColor" d="M100 230V210Q100 190 120 190H200Q220 190 220 210V230Q220 250 240 250H260"/>
+        <use xlink:href="#node" x="100" y="230"/><use xlink:href="#node" x="260" y="250"/>
+      </g>
+      <g color="#ffcf71">
+        <path stroke="currentColor" d="M260 190H280Q300 190 300 170V130Q300 110 320 110H360Q380 110 380 90V70"/>
+        <use xlink:href="#node" x="260" y="190"/><use xlink:href="#node" x="380" y="70"/>
+      </g>
+      <g color="#70bbff">
+        <path stroke="currentColor" d="M340 150V170Q340 190 360 190H400Q420 190 420 210Q420 230 400 230H340"/>
+        <use xlink:href="#node" x="340" y="150"/><use xlink:href="#node" x="340" y="230"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="480" height="300" fill="url(#grid)" mask="url(#fade)"/>
+  <use xlink:href="#lines" filter="url(#soft)" opacity=".38"/>
+  <use xlink:href="#lines"/>
+</svg>

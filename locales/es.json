@@ -1,0 +1,32 @@
+{
+  "language": "Idioma",
+  "nav": "Navegación",
+  "support": "Soporte",
+  "privacy": "Política de privacidad",
+  "heading": "¿Cómo podemos ayudarte?",
+  "intro": "Consulta las respuestas sobre cómo jugar a Dotfinity o escríbenos por correo electrónico.",
+  "faq": "Preguntas frecuentes",
+  "questions": [
+    ["¿Cómo resuelvo un tablero?", "Traza una línea desde cada punto hasta el otro del mismo color. Puedes moverte hacia arriba, abajo, a la izquierda o a la derecha. Une todos los pares y llena todas las casillas sin que se crucen las líneas. Si hay números, une los que sean iguales. Cualquier solución que cumpla estas reglas es válida."],
+    ["¿Cómo corrijo una línea o pido una pista?", "Retrocede por una línea para acortarla o toca cualquiera de sus dos puntos para borrarla. Al tocar Pista, se une un par de puntos y se pueden cortar las líneas que se crucen en el camino. Toca Deshacer para anular el último movimiento."],
+    ["¿Puedo cambiar el tamaño del tablero o ampliarlo?", "Toca el tamaño del tablero en la esquina superior izquierda para elegir uno de los tamaños sugeridos o definir uno a medida. Separa dos dedos para ampliar el tablero. Para moverlo, arrastra desde una casilla vacía o usa dos dedos. Toca Ajustar para verlo entero."],
+    ["¿Dónde se guarda mi progreso?", "Dotfinity funciona sin conexión y guarda en este dispositivo la última partida de cada tamaño. Si empiezas un tablero nuevo, sustituirá al anterior de ese tamaño. Si no se guarda la partida, comprueba el espacio disponible. Al eliminar la app, se borran las partidas locales. Dotfinity no ofrece cuentas ni sincronización en la nube para recuperarlas."],
+    ["¿Puedo volver a jugar un tablero resuelto?", "Toca el icono de fotos, abre un tablero de la galería y toca Repetir. Para regresar a tu partida original, toca Volver. La solución guardada se conserva en la galería."],
+    ["¿Cómo borro las soluciones guardadas?", "En la galería, toca Seleccionar, elige los tableros y toca Borrar. Para vaciar la galería, ve a Ajustes → Vaciar galería. La opción Conservar favoritos está activada de forma predeterminada. Desactívala para borrar también los favoritos. El borrado es permanente. Se conservan tus partidas en curso y tus ajustes."]
+  ],
+  "contact": "¿Aún necesitas ayuda?",
+  "report": "Para informar de un problema, indica el modelo de tu dispositivo y la versión del sistema operativo, y describe lo ocurrido. Evita incluir información sensible y oculta los datos personales en las capturas de pantalla.",
+  "updated": "Última actualización",
+  "summary": "Dotfinity es un juego de lógica sin conexión para iPhone y iPad. La app no recopila ni transmite datos personales mientras juegas.",
+  "sections": [
+    ["Durante el juego", "No necesitas una cuenta ni conexión a internet. La app no incluye anuncios ni herramientas de análisis o seguimiento. Tampoco vende datos personales ni comparte datos de tus partidas con terceros."],
+    ["Datos en tu dispositivo", "Para que puedas retomar tus partidas y volver a ver tus soluciones, Dotfinity guarda en tu dispositivo los ajustes, el progreso de cada tamaño de tablero, los nuevos intentos, las líneas de los tableros resueltos, las fechas de resolución y los favoritos. Dotfinity no guarda copias en servidores ni sincroniza datos entre dispositivos. Tus datos podrían incluirse en las copias de seguridad del dispositivo según su configuración."],
+    ["Conservación y eliminación de los datos del juego", "Al empezar un tablero nuevo, se reemplaza el progreso anterior de ese tamaño. Las soluciones guardadas no caducan. Puedes borrarlas una a una en la galería o ir a Ajustes → Vaciar galería. Desactiva Conservar favoritos para borrar todas las soluciones. Al eliminar la app, se borran sus datos locales. Las copias de seguridad del dispositivo se gestionan por separado."],
+    ["Soporte por correo electrónico", "Si escribes al desarrollador, tu dirección de correo, el mensaje y los archivos adjuntos se usan para responder a tu consulta e investigar el problema. Gmail procesa el correo. Puedes jugar sin contactar con soporte. Evita enviar información sensible."],
+    ["Visitas a este sitio web", "Estas páginas de soporte y privacidad se alojan en GitHub Pages. GitHub registra las direcciones IP de los visitantes por motivos de seguridad. Este sitio no añade herramientas de análisis ni rastreadores publicitarios."],
+    ["Consultas y solicitudes", "Puedes escribir al desarrollador de Dotfinity a la dirección que figura a continuación para hacer preguntas sobre esta política, solicitar el acceso a tus correos de soporte, su rectificación o eliminación, o retirar tu consentimiento para que se sigan utilizando. Los cambios en esta política se publicarán aquí con la fecha actualizada."]
+  ],
+  "retention": "El desarrollador conserva esta información solo mientras sea necesaria para responder a tu consulta, investigar problemas relacionados y darles seguimiento. Cuando deja de ser necesaria, se elimina sin demora, salvo que la ley exija conservarla.",
+  "github": "GitHub Pages y los datos de los visitantes",
+  "google": "Política de privacidad de Google"
+}
